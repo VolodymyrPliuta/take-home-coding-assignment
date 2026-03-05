@@ -268,8 +268,16 @@ function App() {
 
   return (
     <main className="page">
-      <h1>B&amp;H Rental Pricing Calculator</h1>
-      <p className="meta">Select items, choose dates and location, then calculate and retrieve the previous saved rental.</p>
+      <header className="hero">
+        <p className="eyebrow">B&amp;H Photo Video</p>
+        <h1>Rental Pricing Studio</h1>
+        <p className="hero-sub">Select gear, set dates and location, calculate a snapshot, then compare it with your previous rental.</p>
+        <div className="hero-chips">
+          <span className="chip">Catalog: {catalog.length} items</span>
+          <span className="chip">Selected: {selectedItems.length}</span>
+          <span className="chip">Storage: In-memory snapshots</span>
+        </div>
+      </header>
 
       <div className="grid">
         <section className="card">
