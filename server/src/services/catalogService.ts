@@ -1,4 +1,4 @@
-import { CatalogItem } from "./types.js";
+import { CatalogItem } from "../types.js";
 
 const initialCatalog: CatalogItem[] = [
   { id: "cam-sony-a7iv", name: "Sony A7 IV", category: "Camera", dailyRate: 95 },

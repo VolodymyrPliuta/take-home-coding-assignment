@@ -1,5 +1,5 @@
 import { DateTime } from "luxon";
-import { getCatalogItem } from "./catalog.js";
+import { getCatalogItem } from "./catalogService.js";
 import {
   CalculateRentalRequest,
   Category,
@@ -8,7 +8,7 @@ import {
   LocationName,
   RentalSnapshot,
   TimeZone
-} from "./types.js";
+} from "../types.js";
 
 const INSURANCE_ELIGIBLE = new Set<Category>(["Camera", "Lens", "Lighting"]);
 const SALES_TAX_RATE = 0.08875;
