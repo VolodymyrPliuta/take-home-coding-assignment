@@ -1,0 +1,174 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #112039;
+  background: #f6f8fc;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 32px;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1.4fr 1fr;
+  }
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dfe5f0;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+@media (min-width: 700px) {
+  .form-row.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.94rem;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid #c6d2e6;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #1848a3;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.catalog-list,
+.selected-list,
+.breakdown-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.catalog-item,
+.selected-item,
+.breakdown-item {
+  border: 1px solid #e2e8f2;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+}
+
+.item-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pictogram {
+  display: inline-flex;
+  color: #2b5ab8;
+}
+
+.error {
+  color: #b42318;
+  margin: 8px 0;
+}
+
+.success {
+  color: #067647;
+  margin: 8px 0;
+}
+
+.warning {
+  color: #b54708;
+  margin: 8px 0;
+}
+
+.meta {
+  color: #475467;
+  font-size: 0.9rem;
+}
+
+.totals {
+  margin-top: 12px;
+  border-top: 1px solid #e2e8f2;
+  padding-top: 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.breakdown-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 900px) {
+  .breakdown-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.breakdown-card {
+  border: 1px solid #e2e8f2;
+  border-radius: 10px;
+  padding: 10px;
+}
