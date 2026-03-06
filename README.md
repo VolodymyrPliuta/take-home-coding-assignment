@@ -89,6 +89,12 @@ Optional frontend API base URL override:
 - Meets assignment requirement (no database).
 - Data resets on server restart.
 
+## Key Design Decisions (Plain English)
+
+1. Pricing rules are enforced on the backend, so users always get consistent totals.
+2. Each calculation is saved as a snapshot, so older rentals keep their original prices even after catalog rate updates.
+3. Rental dates are interpreted in the selected location's timezone, so day counts stay correct by city.
+4. Data is stored in server memory only, which keeps implementation simple but resets when the server restarts.
 
 ## Assumptions and Trade-offs
 
