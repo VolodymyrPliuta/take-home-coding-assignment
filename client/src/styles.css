@@ -198,6 +198,12 @@ button:disabled {
   gap: 8px;
 }
 
+@media (min-width: 860px) {
+  .catalog-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .catalog-item,
 .selected-item,
 .breakdown-item {
