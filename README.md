@@ -137,7 +137,7 @@ Run the following manual checks:
 
 ## Approximate Time Spent
 
-- ~1 hour total.
+- ~2.5 hours total.
 - Reviewed requirements first.
 - Used Codex in two phases: planning, then execution.
 - Ran manual testing for core flows.
