@@ -226,6 +226,18 @@ button:disabled {
   align-items: center;
 }
 
+.primary-action {
+  margin-top: 12px;
+}
+
+.retrieve-block {
+  margin-top: 6px;
+}
+
+.status-stack {
+  margin-top: 8px;
+}
+
 .item-title {
   display: inline-flex;
   align-items: center;
@@ -235,6 +247,13 @@ button:disabled {
 .pictogram {
   display: inline-flex;
   color: var(--accent-2);
+}
+
+.divider {
+  margin: 16px 0;
+  border: 0;
+  height: 2px;
+  background: var(--line);
 }
 
 .error {

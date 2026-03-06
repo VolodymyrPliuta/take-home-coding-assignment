@@ -353,25 +353,29 @@ function App() {
             })}
           </ul>
 
-          <div style={{ marginTop: 12 }}>
-            <button disabled={loading} onClick={calculate}>
+          <div className="primary-action">
+            <button className="btn-primary" disabled={loading} onClick={calculate}>
               Calculate &amp; Save Rental
             </button>
           </div>
 
-          <hr />
+          <div className="retrieve-block">
+            <hr className="divider" />
 
-          <h3>Retrieve Previous Rental</h3>
-          <div className="inline">
-            <button disabled={loading} onClick={retrieve}>
-              Retrieve Previous Rental
-            </button>
+            <h3>Retrieve Previous Rental</h3>
+            <div className="inline">
+              <button className="btn-ghost" disabled={loading} onClick={retrieve}>
+                Retrieve Previous Rental
+              </button>
+            </div>
+            <p className="meta">Retrieves the second most recently calculated rental from server memory.</p>
           </div>
-          <p className="meta">Retrieves the second most recently calculated rental from server memory.</p>
 
-          {error && <p className="error">{error}</p>}
-          {warning && <p className="warning">{warning}</p>}
-          {status && <p className="success">{status}</p>}
+          <div className="status-stack">
+            {error && <p className="error">{error}</p>}
+            {warning && <p className="warning">{warning}</p>}
+            {status && <p className="success">{status}</p>}
+          </div>
         </section>
 
         <section className="card results-card">
