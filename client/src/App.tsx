@@ -354,7 +354,7 @@ function App() {
           </ul>
 
           <div className="primary-action">
-            <button className="btn-primary" disabled={loading} onClick={calculate}>
+            <button className="btn-primary" disabled={loading || selectedItems.length === 0} onClick={calculate}>
               Calculate &amp; Save Rental
             </button>
           </div>
