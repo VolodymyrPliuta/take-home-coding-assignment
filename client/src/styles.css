@@ -174,18 +174,46 @@ select {
   color: var(--ink-strong);
 }
 
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--accent) 65%, white);
+  outline-offset: 2px;
+}
+
 button {
-  border: 0;
+  border: 2px solid var(--line);
   border-radius: 8px;
-  padding: 10px 14px;
-  background: var(--accent);
-  color: #fff;
+  padding: 10px 15px;
+  font-weight: 700;
   cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 180ms ease;
+}
+
+.btn-primary {
+  color: #fff;
+  background: var(--accent);
+  box-shadow: 4px 4px 0 rgba(16, 18, 24, 0.4);
+}
+
+.btn-ghost {
+  color: var(--line);
+  background: #fff;
+  box-shadow: 4px 4px 0 rgba(16, 18, 24, 0.15);
+}
+
+button:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+}
+
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 5px 5px 0 rgba(16, 18, 24, 0.45);
 }
 
 button:disabled {
   opacity: 0.6;
   cursor: default;
+  transform: none;
 }
 
 .catalog-list,
