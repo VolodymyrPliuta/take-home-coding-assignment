@@ -277,6 +277,13 @@ button:disabled {
   }
 }
 
+@media (min-width: 1024px) {
+  .results-card {
+    position: sticky;
+    top: 14px;
+  }
+}
+
 .breakdown-card {
   border: 2px solid var(--line);
   border-radius: 8px;

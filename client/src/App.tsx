@@ -374,7 +374,7 @@ function App() {
           {status && <p className="success">{status}</p>}
         </section>
 
-        <section className="card">
+        <section className="card results-card">
           <h2>Pricing Breakdown</h2>
 
           {!currentResult && !retrievedResult && <p className="meta">No calculation or retrieval yet.</p>}
